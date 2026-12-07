@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+  width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Microsoft YaHei, SimHei, sans-serif"
+  data-pptx-master="gzu_light_master" data-pptx-master-name="GZU Light"
+  data-pptx-layout="content_sub" data-pptx-layout-name="Title Subtitle and Content">
+  <rect id="light-master-background" x="0" y="0" width="1280" height="720" fill="#FFFFFF"
+    data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="light-master-top-strip" x="0" y="0" width="1280" height="20" fill="#A0040B"
+    data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="light-master-bottom-strip" x="0" y="700" width="1280" height="20" fill="#A0040B"
+    data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="contentsub-subtitle-accent" x="58" y="114" width="10" height="32" rx="2"
+    fill="#A0040B" data-pptx-layer="layout" data-pptx-editable="false"/>
+
+  <g id="contentsub-title-slot" data-pptx-placeholder="title"
+    data-pptx-bounds="45 27 1022 80">
+    <text id="contentsub-title-carrier" data-pptx-carrier="true"
+      x="58" y="79" fill="#000000"
+      font-family="Microsoft YaHei, SimHei, sans-serif"
+      font-size="36" font-weight="bold">{{PAGE_TITLE}}</text>
+  </g>
+  <g id="contentsub-subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-idx="1"
+    data-pptx-bounds="82 112 720 44">
+    <text id="contentsub-subtitle-carrier" data-pptx-carrier="true"
+      x="84" y="141" fill="#000000"
+      font-family="Microsoft YaHei, SimHei, sans-serif"
+      font-size="28" font-weight="bold">{{SUBTITLE}}</text>
+  </g>
+  <g id="contentsub-object-slot" data-pptx-placeholder="object" data-pptx-idx="2"
+    data-pptx-bounds="45 175 1190 485">
+    <text id="contentsub-object-carrier" data-pptx-carrier="true"
+      x="45" y="207" fill="#999999"
+      font-family="Microsoft YaHei, SimHei, sans-serif"
+      font-size="24">{{CONTENT_AREA}}</text>
+  </g>
+  <g id="contentsub-slide-number-slot" data-pptx-placeholder="slide-number" data-pptx-idx="3"
+    data-pptx-bounds="562 664 156 26">
+    <text id="contentsub-slide-number-carrier" data-pptx-carrier="true"
+      x="640" y="682" text-anchor="middle" fill="#999999"
+      font-family="Microsoft YaHei, SimHei, sans-serif" font-size="16">{{PAGE_NUM}}</text>
+  </g>
+</svg>

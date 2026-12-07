@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+  width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Microsoft YaHei, SimHei, sans-serif"
+  data-pptx-master="gzu_red_master" data-pptx-master-name="GZU Red"
+  data-pptx-layout="cover" data-pptx-layout-name="Cover">
+  <rect id="red-master-background" x="0" y="0" width="1280" height="720" fill="#A0040B"
+    data-pptx-layer="master" data-pptx-editable="false"/>
+
+  <g id="cover-cap-band" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="trapezoid" data-pptx-frame="545 300 190 90" fill="#FFFFFF" stroke="none" fill-opacity="0.08" transform="translate(0 690) scale(1, -1)"
+    data-pptx-layer="layout" data-pptx-editable="false">
+  <path d="M 545 390 L 567.5 300 L 712.5 300 L 735 390 Z"/>
+  </g>
+  <g id="cover-cap-board" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="diamond" data-pptx-frame="480 190 320 130" fill="#FFFFFF" stroke="none" fill-opacity="0.08"
+    data-pptx-layer="layout" data-pptx-editable="false">
+  <path d="M 480 255 L 640 190 L 800 255 L 640 320 Z"/>
+  </g>
+  <line id="cover-cap-tassel" x1="800" y1="255" x2="800" y2="365" stroke="#FFFFFF"
+    stroke-opacity="0.08" stroke-width="5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="cover-cap-knot" cx="800" cy="374" r="9" fill="#FFFFFF" fill-opacity="0.08"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+
+  <rect id="cover-white-band" x="0" y="540" width="1280" height="160" fill="#FFFFFF"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="cover-bottom-strip" x="0" y="700" width="1280" height="20" fill="#A0040B"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="cover-frame" x="25" y="30" width="1230" height="505" rx="12" fill="none"
+    stroke="#FFFFFF" stroke-width="2.5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="cover-divider" x1="170" y1="419" x2="1110" y2="419" stroke="#FFFFFF"
+    stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <image id="cover-logo" x="506" y="63" width="268" height="90"
+    href="../images/logo_gzu.png" preserveAspectRatio="xMidYMid meet"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="cover-boundary-dot" cx="640" cy="540" r="11" fill="#FFFFFF" stroke="#A0040B"
+    stroke-width="5" data-pptx-layer="layout" data-pptx-editable="false"/>
+
+  <circle id="cover-avatar-circle" cx="514" cy="624" r="26" fill="#D8D6D7"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="cover-avatar-head" cx="514" cy="617" r="6.5" fill="#FFFFFF"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+  <path id="cover-avatar-body" d="M 502 638 Q 514 623 526 638 Z" fill="#FFFFFF"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+
+  <g id="cover-title-slot" data-pptx-placeholder="title"
+    data-pptx-bounds="140 207 1000 96">
+    <text id="cover-title-carrier" data-pptx-carrier="true"
+      x="640" y="276" text-anchor="middle" fill="#FFFFFF"
+      font-family="Microsoft YaHei, SimHei, sans-serif"
+      font-size="64" font-weight="bold">{{TITLE}}</text>
+  </g>
+  <g id="cover-subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-idx="1"
+    data-pptx-bounds="334 314 612 64">
+    <text id="cover-subtitle-carrier" data-pptx-carrier="true"
+      x="640" y="356" text-anchor="middle" fill="#FFFFFF"
+      font-family="Microsoft YaHei, SimHei, sans-serif"
+      font-size="28">{{SUBTITLE}}</text>
+  </g>
+  <g id="cover-author-slot" data-pptx-placeholder="body" data-pptx-idx="2"
+    data-pptx-bounds="543 598 320 56">
+    <text id="cover-author-carrier" data-pptx-carrier="true"
+      x="556" y="636" fill="#000000"
+      font-family="Microsoft YaHei, SimHei, sans-serif"
+      font-size="28" font-weight="bold">{{AUTHOR}}</text>
+  </g>
+  <g id="cover-date-slot" data-pptx-placeholder="date" data-pptx-idx="3"
+    data-pptx-bounds="490 656 300 44">
+    <text id="cover-date-carrier" data-pptx-carrier="true"
+      x="640" y="682" text-anchor="middle" fill="#333333"
+      font-family="Microsoft YaHei, SimHei, sans-serif"
+      font-size="20">{{DATE}}</text>
+  </g>
+</svg>

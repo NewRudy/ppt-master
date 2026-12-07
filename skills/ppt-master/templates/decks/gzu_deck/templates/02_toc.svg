@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+  width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Microsoft YaHei, SimHei, sans-serif"
+  data-pptx-master="gzu_red_master" data-pptx-master-name="GZU Red"
+  data-pptx-layout="agenda" data-pptx-layout-name="Agenda">
+  <rect id="red-master-background" x="0" y="0" width="1280" height="720" fill="#A0040B"
+    data-pptx-layer="master" data-pptx-editable="false"/>
+  <rect id="toc-bg-field" x="0" y="0" width="1280" height="720" fill="#FFFFFF"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="toc-red-zone" x="0" y="0" width="1280" height="232" fill="#A0040B"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="toc-bottom-strip" x="0" y="700" width="1280" height="20" fill="#A0040B"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="toc-frame" x="25" y="30" width="1230" height="202" rx="12" fill="none"
+    stroke="#FFFFFF" stroke-width="2.5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="toc-boundary-dot" cx="640" cy="232" r="11" fill="#FFFFFF" stroke="#A0040B"
+    stroke-width="5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="toc-heading-ghost" x="640" y="158" text-anchor="middle" fill="#FFFFFF"
+    fill-opacity="0.1" font-family="Microsoft YaHei, SimHei, sans-serif" font-size="68"
+    data-pptx-layer="layout" data-pptx-editable="false">CONTENTS</text>
+  <text id="toc-heading" x="640" y="120" text-anchor="middle" fill="#FFFFFF"
+    font-family="Microsoft YaHei, SimHei, sans-serif" font-size="72" font-weight="bold"
+    data-pptx-layer="layout" data-pptx-editable="false">目录</text>
+  <text id="toc-number-1" x="289" y="369" text-anchor="middle" fill="#A0040B"
+    font-family="Microsoft YaHei, SimHei, sans-serif" font-size="44" font-weight="bold"
+    data-pptx-layer="layout" data-pptx-editable="false">01</text>
+  <text id="toc-number-2" x="716" y="369" text-anchor="middle" fill="#A0040B"
+    font-family="Microsoft YaHei, SimHei, sans-serif" font-size="44" font-weight="bold"
+    data-pptx-layer="layout" data-pptx-editable="false">02</text>
+  <text id="toc-number-3" x="289" y="548" text-anchor="middle" fill="#A0040B"
+    font-family="Microsoft YaHei, SimHei, sans-serif" font-size="44" font-weight="bold"
+    data-pptx-layer="layout" data-pptx-editable="false">03</text>
+  <text id="toc-number-4" x="716" y="548" text-anchor="middle" fill="#A0040B"
+    font-family="Microsoft YaHei, SimHei, sans-serif" font-size="44" font-weight="bold"
+    data-pptx-layer="layout" data-pptx-editable="false">04</text>
+
+  <g id="toc-item-1-slot" data-pptx-placeholder="body" data-pptx-idx="1"
+    data-pptx-bounds="338 318 300 64">
+    <text id="toc-item-1-carrier" data-pptx-carrier="true"
+      x="338" y="364" fill="#000000"
+      font-family="Microsoft YaHei, SimHei, sans-serif"
+      font-size="32">{{TOC_ITEM_1_TITLE}}</text>
+  </g>
+  <g id="toc-item-2-slot" data-pptx-placeholder="body" data-pptx-idx="2"
+    data-pptx-bounds="765 318 420 64">
+    <text id="toc-item-2-carrier" data-pptx-carrier="true"
+      x="765" y="364" fill="#000000"
+      font-family="Microsoft YaHei, SimHei, sans-serif"
+      font-size="32">{{TOC_ITEM_2_TITLE}}</text>
+  </g>
+  <g id="toc-item-3-slot" data-pptx-placeholder="body" data-pptx-idx="3"
+    data-pptx-bounds="338 498 300 64">
+    <text id="toc-item-3-carrier" data-pptx-carrier="true"
+      x="338" y="544" fill="#000000"
+      font-family="Microsoft YaHei, SimHei, sans-serif"
+      font-size="32">{{TOC_ITEM_3_TITLE}}</text>
+  </g>
+  <g id="toc-item-4-slot" data-pptx-placeholder="body" data-pptx-idx="4"
+    data-pptx-bounds="765 498 420 64">
+    <text id="toc-item-4-carrier" data-pptx-carrier="true"
+      x="765" y="544" fill="#000000"
+      font-family="Microsoft YaHei, SimHei, sans-serif"
+      font-size="32">{{TOC_ITEM_4_TITLE}}</text>
+  </g>
+</svg>

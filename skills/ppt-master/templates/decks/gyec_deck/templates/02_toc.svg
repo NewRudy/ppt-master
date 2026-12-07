@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+  width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Microsoft YaHei, SimHei, sans-serif"
+  data-pptx-master="gyec_dark_master" data-pptx-master-name="GYEC Dark"
+  data-pptx-layout="agenda" data-pptx-layout-name="Agenda">
+  <rect id="dark-master-background" x="0" y="0" width="1280" height="720" fill="#1A79D5"
+    data-pptx-layer="master" data-pptx-editable="false"/>
+
+  <image id="agenda-background" x="0" y="0" width="1280" height="720"
+    href="../images/bg_section.jpeg" preserveAspectRatio="xMidYMid slice"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="agenda-heading" x="120" y="300" fill="#FFFFFF"
+    font-family="Microsoft YaHei, SimHei, sans-serif"
+    font-size="52" font-weight="bold" data-pptx-layer="layout" data-pptx-editable="false">目  录</text>
+  <rect id="agenda-heading-accent" x="122" y="322" width="56" height="4" fill="#FFC000"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="agenda-heading-en" x="120" y="370" fill="#FFFFFF" fill-opacity="0.6"
+    font-family="Microsoft YaHei, SimHei, sans-serif" font-size="24" letter-spacing="6"
+    data-pptx-layer="layout" data-pptx-editable="false">CONTENTS</text>
+  <text id="agenda-number-1" x="460" y="220" fill="#FFC000"
+    font-family="Microsoft YaHei, SimHei, sans-serif" font-size="28" font-weight="bold"
+    data-pptx-layer="layout" data-pptx-editable="false">01</text>
+  <line id="agenda-rule-1" x1="530" y1="234" x2="1170" y2="234" stroke="#FFFFFF"
+    stroke-opacity="0.25" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="agenda-number-2" x="460" y="340" fill="#FFC000"
+    font-family="Microsoft YaHei, SimHei, sans-serif" font-size="28" font-weight="bold"
+    data-pptx-layer="layout" data-pptx-editable="false">02</text>
+  <line id="agenda-rule-2" x1="530" y1="354" x2="1170" y2="354" stroke="#FFFFFF"
+    stroke-opacity="0.25" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="agenda-number-3" x="460" y="460" fill="#FFC000"
+    font-family="Microsoft YaHei, SimHei, sans-serif" font-size="28" font-weight="bold"
+    data-pptx-layer="layout" data-pptx-editable="false">03</text>
+  <line id="agenda-rule-3" x1="530" y1="474" x2="1170" y2="474" stroke="#FFFFFF"
+    stroke-opacity="0.25" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="agenda-number-4" x="460" y="580" fill="#FFC000"
+    font-family="Microsoft YaHei, SimHei, sans-serif" font-size="28" font-weight="bold"
+    data-pptx-layer="layout" data-pptx-editable="false">04</text>
+  <line id="agenda-rule-4" x1="530" y1="594" x2="1170" y2="594" stroke="#FFFFFF"
+    stroke-opacity="0.25" stroke-width="1" data-pptx-layer="layout" data-pptx-editable="false"/>
+
+  <g id="agenda-item-1-slot" data-pptx-placeholder="body" data-pptx-idx="1"
+    data-pptx-bounds="530 186 640 48">
+    <text id="agenda-item-1-carrier" data-pptx-carrier="true"
+      x="530" y="220" fill="#FFFFFF"
+      font-family="Microsoft YaHei, SimHei, sans-serif"
+      font-size="32">{{TOC_ITEM_1_TITLE}}</text>
+  </g>
+  <g id="agenda-item-2-slot" data-pptx-placeholder="body" data-pptx-idx="2"
+    data-pptx-bounds="530 306 640 48">
+    <text id="agenda-item-2-carrier" data-pptx-carrier="true"
+      x="530" y="340" fill="#FFFFFF"
+      font-family="Microsoft YaHei, SimHei, sans-serif"
+      font-size="32">{{TOC_ITEM_2_TITLE}}</text>
+  </g>
+  <g id="agenda-item-3-slot" data-pptx-placeholder="body" data-pptx-idx="3"
+    data-pptx-bounds="530 426 640 48">
+    <text id="agenda-item-3-carrier" data-pptx-carrier="true"
+      x="530" y="460" fill="#FFFFFF"
+      font-family="Microsoft YaHei, SimHei, sans-serif"
+      font-size="32">{{TOC_ITEM_3_TITLE}}</text>
+  </g>
+  <g id="agenda-item-4-slot" data-pptx-placeholder="body" data-pptx-idx="4"
+    data-pptx-bounds="530 546 640 48">
+    <text id="agenda-item-4-carrier" data-pptx-carrier="true"
+      x="530" y="580" fill="#FFFFFF"
+      font-family="Microsoft YaHei, SimHei, sans-serif"
+      font-size="32">{{TOC_ITEM_4_TITLE}}</text>
+  </g>
+</svg>

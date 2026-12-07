@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+  width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Microsoft YaHei, SimHei, sans-serif"
+  data-pptx-master="gzu_red_master" data-pptx-master-name="GZU Red"
+  data-pptx-layout="ending" data-pptx-layout-name="Closing">
+  <rect id="red-master-background" x="0" y="0" width="1280" height="720" fill="#A0040B"
+    data-pptx-layer="master" data-pptx-editable="false"/>
+
+  <g id="ending-cap-band" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="trapezoid" data-pptx-frame="545 300 190 90" fill="#FFFFFF" stroke="none" fill-opacity="0.08" transform="translate(0 690) scale(1, -1)"
+    data-pptx-layer="layout" data-pptx-editable="false">
+  <path d="M 545 390 L 567.5 300 L 712.5 300 L 735 390 Z"/>
+  </g>
+  <g id="ending-cap-board" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="diamond" data-pptx-frame="480 190 320 130" fill="#FFFFFF" stroke="none" fill-opacity="0.08"
+    data-pptx-layer="layout" data-pptx-editable="false">
+  <path d="M 480 255 L 640 190 L 800 255 L 640 320 Z"/>
+  </g>
+  <line id="ending-cap-tassel" x1="800" y1="255" x2="800" y2="365" stroke="#FFFFFF"
+    stroke-opacity="0.08" stroke-width="5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="ending-cap-knot" cx="800" cy="374" r="9" fill="#FFFFFF" fill-opacity="0.08"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+
+  <rect id="ending-white-band" x="0" y="540" width="1280" height="160" fill="#FFFFFF"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="ending-bottom-strip" x="0" y="700" width="1280" height="20" fill="#A0040B"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+  <rect id="ending-frame" x="25" y="30" width="1230" height="505" rx="12" fill="none"
+    stroke="#FFFFFF" stroke-width="2.5" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <line id="ending-divider" x1="170" y1="419" x2="1110" y2="419" stroke="#FFFFFF"
+    stroke-width="2" data-pptx-layer="layout" data-pptx-editable="false"/>
+  <image id="ending-logo" x="506" y="63" width="268" height="90"
+    href="../images/logo_gzu.png" preserveAspectRatio="xMidYMid meet"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+  <circle id="ending-boundary-dot" cx="640" cy="540" r="11" fill="#FFFFFF" stroke="#A0040B"
+    stroke-width="5" data-pptx-layer="layout" data-pptx-editable="false"/>
+
+  <g id="ending-title-slot" data-pptx-placeholder="title"
+    data-pptx-bounds="240 190 800 110">
+    <text id="ending-title-carrier" data-pptx-carrier="true"
+      x="640" y="262" text-anchor="middle" fill="#FFFFFF"
+      font-family="Microsoft YaHei, SimHei, sans-serif"
+      font-size="80" font-weight="bold">{{THANK_YOU}}</text>
+  </g>
+  <g id="ending-subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-idx="1"
+    data-pptx-bounds="140 300 1000 115">
+    <text id="ending-subtitle-carrier" data-pptx-carrier="true"
+      x="640" y="385" text-anchor="middle" fill="#FFFFFF"
+      font-family="Microsoft YaHei, SimHei, sans-serif"
+      font-size="80" font-weight="bold">{{ENDING_SUBTITLE}}</text>
+  </g>
+</svg>

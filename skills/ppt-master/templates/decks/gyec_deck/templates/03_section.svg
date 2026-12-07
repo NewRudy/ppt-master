@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+  width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Microsoft YaHei, SimHei, sans-serif"
+  data-pptx-master="gyec_dark_master" data-pptx-master-name="GYEC Dark"
+  data-pptx-layout="section" data-pptx-layout-name="Section Header">
+  <rect id="dark-master-background" x="0" y="0" width="1280" height="720" fill="#1A79D5"
+    data-pptx-layer="master" data-pptx-editable="false"/>
+
+  <image id="section-background" x="0" y="0" width="1280" height="720"
+    href="../images/bg_section.jpeg" preserveAspectRatio="xMidYMid slice"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+  <text id="section-brand-line" x="80" y="660" fill="#FFFFFF" fill-opacity="0.7"
+    font-family="Microsoft YaHei, SimHei, sans-serif" font-size="16"
+    data-pptx-layer="layout" data-pptx-editable="false">Guikan Digital®</text>
+  <rect id="section-title-accent" x="631" y="352" width="56" height="5" fill="#FFC000"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+
+  <g id="section-number-slot" data-pptx-placeholder="body" data-pptx-idx="1"
+    data-pptx-bounds="170 385 500 285">
+    <text id="section-number-carrier" data-pptx-carrier="true"
+      x="340" y="600" text-anchor="middle" fill="#FFFFFF" fill-opacity="0.12"
+      font-family="Microsoft YaHei, SimHei, sans-serif"
+      font-size="200" font-weight="bold">{{CHAPTER_NUM}}</text>
+  </g>
+  <g id="section-subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-idx="2"
+    data-pptx-bounds="600 178 520 46">
+    <text id="section-subtitle-carrier" data-pptx-carrier="true"
+      x="631" y="210" fill="#FFFFFF" fill-opacity="0.8"
+      font-family="Microsoft YaHei, SimHei, sans-serif"
+      font-size="24" letter-spacing="4">{{CHAPTER_SUBTITLE}}</text>
+  </g>
+  <g id="section-title-slot" data-pptx-placeholder="title"
+    data-pptx-bounds="600 270 580 82">
+    <text id="section-title-carrier" data-pptx-carrier="true"
+      x="631" y="330" fill="#FFC000"
+      font-family="Microsoft YaHei, SimHei, sans-serif"
+      font-size="52" font-weight="bold">{{CHAPTER_TITLE}}</text>
+  </g>
+</svg>

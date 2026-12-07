@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+  width="1280" height="720" viewBox="0 0 1280 720"
+  font-family="Microsoft YaHei, SimHei, sans-serif"
+  data-pptx-master="gyec_dark_master" data-pptx-master-name="GYEC Dark"
+  data-pptx-layout="cover" data-pptx-layout-name="Cover">
+  <rect id="dark-master-background" x="0" y="0" width="1280" height="720" fill="#1A79D5"
+    data-pptx-layer="master" data-pptx-editable="false"/>
+
+  <image id="cover-background" x="0" y="0" width="1280" height="720"
+    href="../images/bg_cover.jpeg" preserveAspectRatio="xMidYMid slice"
+    data-pptx-layer="layout" data-pptx-editable="false"/>
+
+  <g id="cover-title-slot" data-pptx-placeholder="title"
+    data-pptx-bounds="98 470 880 76">
+    <text id="cover-title-carrier" data-pptx-carrier="true"
+      x="98" y="526" fill="#F8CBAD"
+      font-family="Microsoft YaHei, SimHei, sans-serif"
+      font-size="52" font-weight="bold">{{TITLE}}</text>
+  </g>
+  <g id="cover-subtitle-slot" data-pptx-placeholder="subtitle" data-pptx-idx="1"
+    data-pptx-bounds="98 548 720 44">
+    <text id="cover-subtitle-carrier" data-pptx-carrier="true"
+      x="98" y="580" fill="#FFFFFF" fill-opacity="0.85"
+      font-family="Microsoft YaHei, SimHei, sans-serif"
+      font-size="28">{{SUBTITLE}}</text>
+  </g>
+  <g id="cover-author-slot" data-pptx-placeholder="body" data-pptx-idx="2"
+    data-pptx-bounds="98 614 480 40">
+    <text id="cover-author-carrier" data-pptx-carrier="true"
+      x="98" y="642" fill="#FFFFFF" fill-opacity="0.85"
+      font-family="Microsoft YaHei, SimHei, sans-serif"
+      font-size="24">{{AUTHOR}}</text>
+  </g>
+  <g id="cover-date-slot" data-pptx-placeholder="date" data-pptx-idx="3"
+    data-pptx-bounds="98 656 480 28">
+    <text id="cover-date-carrier" data-pptx-carrier="true"
+      x="98" y="676" fill="#FFFFFF" fill-opacity="0.7"
+      font-family="Microsoft YaHei, SimHei, sans-serif"
+      font-size="20">{{DATE}}</text>
+  </g>
+</svg>
